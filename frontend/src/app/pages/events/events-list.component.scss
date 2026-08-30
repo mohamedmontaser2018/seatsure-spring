@@ -1,0 +1,59 @@
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  color: #1e293b;
+}
+
+.hint {
+  color: #64748b;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.event-card {
+  display: block;
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.event-card h2 {
+  margin: 0 0 0.4rem;
+  color: #7c3aed;
+  font-size: 1.1rem;
+}
+
+.venue,
+.date {
+  margin: 0.15rem 0;
+  color: #475569;
+  font-size: 0.9rem;
+}
+
+.seats {
+  margin: 0.5rem 0 0;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}

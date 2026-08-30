@@ -1,0 +1,154 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.back {
+  color: #7c3aed;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+h1 {
+  margin: 0.6rem 0 0.2rem;
+  color: #1e293b;
+}
+
+.meta {
+  color: #64748b;
+  margin: 0 0 1rem;
+}
+
+.hint {
+  color: #64748b;
+}
+
+.error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.success {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 0.5rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.hold-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  background: #ede9fe;
+  color: #5b21b6;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.hold-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.hold-actions button {
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.confirm {
+  background: #7c3aed;
+  color: #fff;
+}
+
+.release {
+  background: #fff;
+  color: #7c3aed;
+  border: 1px solid #7c3aed !important;
+}
+
+.legend {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+  font-size: 0.8rem;
+  color: #475569;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.swatch {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.swatch.available {
+  background: #bbf7d0;
+}
+
+.swatch.held {
+  background: #fed7aa;
+}
+
+.swatch.held-by-me {
+  background: #ddd6fe;
+}
+
+.swatch.booked {
+  background: #cbd5e1;
+}
+
+.seat-map {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(52px, 1fr));
+  gap: 0.5rem;
+}
+
+.seat {
+  padding: 0.6rem 0;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.seat.available {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+.seat.held {
+  background: #fed7aa;
+  color: #9a3412;
+  cursor: not-allowed;
+}
+
+.seat.held-by-me {
+  background: #ddd6fe;
+  color: #5b21b6;
+  border-color: #7c3aed;
+}
+
+.seat.booked {
+  background: #e2e8f0;
+  color: #94a3b8;
+  cursor: not-allowed;
+}

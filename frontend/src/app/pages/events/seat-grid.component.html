@@ -1,0 +1,50 @@
+<div class="page">
+  <a routerLink="/events" class="back">&larr; All events</a>
+
+  @if (event) {
+    <h1>{{ event.name }}</h1>
+    <p class="meta">{{ event.venue }} &middot; {{ event.eventDate | date: 'medium' }}</p>
+  }
+
+  @if (loading) {
+    <p class="hint">Loading seats...</p>
+  }
+
+  @if (error) {
+    <p class="error">{{ error }}</p>
+  }
+
+  @if (info) {
+    <p class="success">{{ info }}</p>
+  }
+
+  @if (myHeldSeat) {
+    <div class="hold-banner">
+      <span>You're holding seat <strong>{{ myHeldSeat }}</strong> - expires in {{ secondsLeft }}s</span>
+      <div class="hold-actions">
+        <button class="confirm" (click)="confirm()">Confirm booking</button>
+        <button class="release" (click)="release()">Release</button>
+      </div>
+    </div>
+  }
+
+  <div class="legend">
+    <span class="legend-item"><i class="swatch available"></i> Available</span>
+    <span class="legend-item"><i class="swatch held"></i> Held by someone else</span>
+    <span class="legend-item"><i class="swatch held-by-me"></i> Held by you</span>
+    <span class="legend-item"><i class="swatch booked"></i> Booked</span>
+  </div>
+
+  <div class="seat-map">
+    @for (seat of seats; track seat.seatId) {
+      <button
+        type="button"
+        [class]="seatClass(seat)"
+        [disabled]="seat.status === 'BOOKED' || (seat.status === 'HELD' && !seat.heldByMe)"
+        (click)="selectSeat(seat)"
+      >
+        {{ seat.seatId }}
+      </button>
+    }
+  </div>
+</div>

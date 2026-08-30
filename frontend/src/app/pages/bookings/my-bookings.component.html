@@ -1,0 +1,27 @@
+<div class="page">
+  <h1>My bookings</h1>
+
+  @if (loading) {
+    <p class="hint">Loading...</p>
+  }
+
+  @if (error) {
+    <p class="error">{{ error }}</p>
+  }
+
+  @if (!loading && bookings.length === 0 && !error) {
+    <p class="hint">No bookings yet. <a routerLink="/events">Browse events</a></p>
+  }
+
+  <div class="booking-list">
+    @for (booking of bookings; track booking.id) {
+      <div class="booking-card">
+        <div>
+          <h2>{{ booking.eventName }}</h2>
+          <p class="seat">Seat {{ booking.seatId }}</p>
+        </div>
+        <p class="date">{{ booking.bookedAt | date: 'medium' }}</p>
+      </div>
+    }
+  </div>
+</div>

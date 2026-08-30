@@ -1,0 +1,31 @@
+<div class="auth-page">
+  <form class="auth-card" (ngSubmit)="submit()" #form="ngForm">
+    <h1>SeatSure</h1>
+    <p class="subtitle">Create an account to start booking</p>
+
+    @if (error) {
+      <div class="error">{{ error }}</div>
+    }
+
+    <label>
+      Username
+      <input name="username" [(ngModel)]="username" required minlength="3" autocomplete="username" />
+    </label>
+
+    <label>
+      Email
+      <input type="email" name="email" [(ngModel)]="email" required autocomplete="email" />
+    </label>
+
+    <label>
+      Password
+      <input type="password" name="password" [(ngModel)]="password" required minlength="6" autocomplete="new-password" />
+    </label>
+
+    <button type="submit" [disabled]="form.invalid || loading">
+      {{ loading ? 'Creating account...' : 'Create account' }}
+    </button>
+
+    <p class="switch">Already have an account? <a routerLink="/login">Sign in</a></p>
+  </form>
+</div>

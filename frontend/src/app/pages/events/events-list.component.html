@@ -1,0 +1,26 @@
+<div class="page">
+  <h1>Upcoming events</h1>
+
+  @if (loading) {
+    <p class="hint">Loading events...</p>
+  }
+
+  @if (error) {
+    <p class="error">{{ error }}</p>
+  }
+
+  <div class="event-grid">
+    @for (event of events; track event.id) {
+      <a class="event-card" [routerLink]="['/events', event.id]">
+        <h2>{{ event.name }}</h2>
+        <p class="venue">{{ event.venue }}</p>
+        <p class="date">{{ event.eventDate | date: 'medium' }}</p>
+        <p class="seats">{{ event.seatIds.length }} seats</p>
+      </a>
+    }
+  </div>
+
+  @if (!loading && events.length === 0 && !error) {
+    <p class="hint">No events yet.</p>
+  }
+</div>

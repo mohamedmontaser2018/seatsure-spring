@@ -1,0 +1,57 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  color: #1e293b;
+}
+
+.hint {
+  color: #64748b;
+}
+
+.hint a {
+  color: #7c3aed;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.booking-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.booking-card h2 {
+  margin: 0 0 0.2rem;
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.seat {
+  margin: 0;
+  color: #7c3aed;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.date {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.85rem;
+}

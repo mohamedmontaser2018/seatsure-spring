@@ -1,0 +1,19 @@
+<nav class="navbar">
+  <a routerLink="/events" class="brand">SeatSure</a>
+
+  <div class="nav-links">
+    @if (auth.isLoggedIn()) {
+      <a routerLink="/events">Events</a>
+      <a routerLink="/my-bookings">My bookings</a>
+      <span class="user">{{ auth.username() }}</span>
+      <button (click)="logout()">Sign out</button>
+    } @else {
+      <a routerLink="/login">Sign in</a>
+      <a routerLink="/register">Register</a>
+    }
+  </div>
+</nav>
+
+<main>
+  <router-outlet />
+</main>

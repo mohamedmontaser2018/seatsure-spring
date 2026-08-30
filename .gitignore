@@ -1,0 +1,28 @@
+# --- Backend (Gradle / Spring Boot) ---
+backend/build/
+backend/.gradle/
+backend/data/
+backend/out/
+!gradle/wrapper/gradle-wrapper.jar
+*.class
+*.log
+
+# --- Frontend (Angular / npm) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/npm-debug.log*
+
+# --- Environment / secrets ---
+.env
+.env.*
+*.pem
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# --- OS ---
+Thumbs.db
